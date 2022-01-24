@@ -1,1 +1,1 @@
-Welcome to the dexcount-gradle-plugin wiki!
+Do not make wikis for no reason. Wikis are for docs or the maintainer's opinion.
